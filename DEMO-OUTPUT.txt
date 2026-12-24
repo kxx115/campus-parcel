@@ -1,0 +1,20 @@
+CampusParcel demo - one trip, no forgotten parcels
+
+Pickup point: North Gate
+  SF-1024 dorm=Dorm A hours_left=5 weight=2.5kg urgency=103.5
+  JD-331 dorm=Dorm B hours_left=12 weight=4.0kg urgency=84.0
+
+Pickup point: South Gate
+  ZT-909 dorm=Dorm A hours_left=2 weight=1.2kg urgency=95.6
+
+Pickup point: Library Locker
+  YT-778 dorm=Dorm A hours_left=30 weight=0.8kg urgency=38.4
+
+Buddy matches (same dorm, capacity checked):
+  SF-1024 -> Lin
+  ZT-909 -> Lin
+  JD-331 -> Mei
+  YT-778 -> self pickup
+
+Audit hash: ef4b4f71a28c035d  parcels=4 points=3
+Offline stdlib only. No real parcel data, no carrier API.
